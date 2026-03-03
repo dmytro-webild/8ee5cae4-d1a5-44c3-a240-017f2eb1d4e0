@@ -47,9 +47,10 @@ export default function AboutPage() {
             { value: "150+", title: "Happy Clients Worldwide" },
           ]}
           useInvertedBackground={false}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUfw3w0IXHUH2ShdWc3nLNlDd/a-professional-team-of-web-designers-and-1772524542275-27451053.png?_wi=2"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUfw3w0IXHUH2ShdWc3nLNlDd/a-professional-team-of-web-designers-and-1772524542275-27451053.png"
           imageAlt="ProjectKoala team working together"
           mediaAnimation="slide-up"
+          metricsAnimation="slide-up"
         />
       </div>
 
@@ -63,20 +64,11 @@ export default function AboutPage() {
           faqsAnimation="slide-up"
           faqs={[
             {
-              id: "1",
-              title: "What is our core philosophy?",
-              content: "We believe that great web design and SEO are not separate disciplines. We integrate them seamlessly to create digital experiences that are both beautiful and highly functional. Our philosophy centers on understanding your business goals and translating them into measurable results.",
-            },
+              id: "1",              title: "What is our core philosophy?",              content: "We believe that great web design and SEO are not separate disciplines. We integrate them seamlessly to create digital experiences that are both beautiful and highly functional. Our philosophy centers on understanding your business goals and translating them into measurable results."},
             {
-              id: "2",
-              title: "How do we ensure quality?",
-              content: "Quality is built into every stage of our process. We conduct thorough testing, implement best practices, and continuously monitor performance. Our team stays updated with the latest industry standards and technologies to deliver cutting-edge solutions.",
-            },
+              id: "2",              title: "How do we ensure quality?",              content: "Quality is built into every stage of our process. We conduct thorough testing, implement best practices, and continuously monitor performance. Our team stays updated with the latest industry standards and technologies to deliver cutting-edge solutions."},
             {
-              id: "3",
-              title: "What makes ProjectKoala different?",
-              content: "We combine world-class design with data-driven SEO strategy. Unlike many agencies that focus on vanity metrics, we measure what matters: your business growth. We're genuinely invested in your success and treat your goals as our own.",
-            },
+              id: "3",              title: "What makes ProjectKoala different?",              content: "We combine world-class design with data-driven SEO strategy. Unlike many agencies that focus on vanity metrics, we measure what matters: your business growth. We're genuinely invested in your success and treat your goals as our own."},
           ]}
         />
       </div>

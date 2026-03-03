@@ -5,36 +5,22 @@ import { ServiceWrapper } from "@/components/ServiceWrapper";
 import Tag from "@/tag/Tag";
 
 const lato = Lato({
-  variable: "--font-lato",
-  subsets: ["latin"],
+  variable: "--font-lato",  subsets: ["latin"],
   weight: ["100", "300", "400", "700", "900"],
 });
 
 export const metadata: Metadata = {
-  title: "ProjectKoala - Web Design & SEO Agency",
-  description: "Transform your digital presence with ProjectKoala. Expert web design and SEO services that deliver real results. 500+ successful projects, 98% client satisfaction.",
-  keywords: "web design, SEO agency, digital marketing, web development, search engine optimization, responsive design, local SEO, e-commerce",
-  metadataBase: new URL("https://projectkoala.com"),
+  title: "ProjectKoala - Web Design & SEO Agency",  description: "Transform your digital presence with ProjectKoala. Expert web design and SEO services that deliver real results. 500+ successful projects, 98% client satisfaction.",  keywords: "web design, SEO agency, digital marketing, web development, search engine optimization, responsive design, local SEO, e-commerce",  metadataBase: new URL("https://projectkoala.com"),
   alternates: {
-    canonical: "https://projectkoala.com",
-  },
+    canonical: "https://projectkoala.com"},
   openGraph: {
-    title: "ProjectKoala - Web Design & SEO Agency",
-    description: "Expert web design and SEO services that drive real business growth. 500+ projects completed.",
-    type: "website",
-    siteName: "ProjectKoala",
-    images: [
+    title: "ProjectKoala - Web Design & SEO Agency",    description: "Expert web design and SEO services that drive real business growth. 500+ projects completed.",    type: "website",    siteName: "ProjectKoala",    images: [
       {
-        url: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUfw3w0IXHUH2ShdWc3nLNlDd/a-modern-clean-web-design-and-analytics--1772524543814-04734a53.png",
-        alt: "ProjectKoala Web Design & SEO Services",
-      },
+        url: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUfw3w0IXHUH2ShdWc3nLNlDd/a-modern-clean-web-design-and-analytics--1772524543814-04734a53.png",        alt: "ProjectKoala Web Design & SEO Services"},
     ],
   },
   twitter: {
-    card: "summary_large_image",
-    title: "ProjectKoala - Web Design & SEO Agency",
-    description: "Transform your digital presence with expert web design and SEO strategies.",
-    images: ["https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUfw3w0IXHUH2ShdWc3nLNlDd/a-modern-clean-web-design-and-analytics--1772524543814-04734a53.png"],
+    card: "summary_large_image",    title: "ProjectKoala - Web Design & SEO Agency",    description: "Transform your digital presence with expert web design and SEO strategies.",    images: ["https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUfw3w0IXHUH2ShdWc3nLNlDd/a-modern-clean-web-design-and-analytics--1772524543814-04734a53.png"],
   },
   robots: {
     index: true,

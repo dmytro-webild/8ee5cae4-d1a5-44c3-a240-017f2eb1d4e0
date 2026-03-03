@@ -46,35 +46,17 @@ export default function FaqPage() {
           faqsAnimation="slide-up"
           faqs={[
             {
-              id: "1",
-              title: "How long does a typical web design project take?",
-              content: "Most web design projects take 8-12 weeks from initial consultation to launch, depending on complexity and scope. We work collaboratively throughout the process to ensure your vision is realized.",
-            },
+              id: "1",              title: "How long does a typical web design project take?",              content: "Most web design projects take 8-12 weeks from initial consultation to launch, depending on complexity and scope. We work collaboratively throughout the process to ensure your vision is realized."},
             {
-              id: "2",
-              title: "How soon will I see results from SEO?",
-              content: "SEO is a long-term strategy. While some improvements may appear within 6-8 weeks, significant results typically materialize within 3-6 months as search engines index and rank your content.",
-            },
+              id: "2",              title: "How soon will I see results from SEO?",              content: "SEO is a long-term strategy. While some improvements may appear within 6-8 weeks, significant results typically materialize within 3-6 months as search engines index and rank your content."},
             {
-              id: "3",
-              title: "Do you provide ongoing maintenance and support?",
-              content: "Yes! We offer ongoing maintenance, hosting, and support packages to keep your website secure, fast, and up-to-date. Our team is always available to help.",
-            },
+              id: "3",              title: "Do you provide ongoing maintenance and support?",              content: "Yes! We offer ongoing maintenance, hosting, and support packages to keep your website secure, fast, and up-to-date. Our team is always available to help."},
             {
-              id: "4",
-              title: "What is your pricing model?",
-              content: "We offer customized pricing based on your specific needs. After understanding your goals and requirements, we provide a transparent quote with no hidden fees.",
-            },
+              id: "4",              title: "What is your pricing model?",              content: "We offer customized pricing based on your specific needs. After understanding your goals and requirements, we provide a transparent quote with no hidden fees."},
             {
-              id: "5",
-              title: "Can you help improve my existing website's SEO?",
-              content: "Absolutely! Our SEO audit process identifies opportunities on your current site. We'll provide recommendations and implement improvements to boost your rankings.",
-            },
+              id: "5",              title: "Can you help improve my existing website's SEO?",              content: "Absolutely! Our SEO audit process identifies opportunities on your current site. We'll provide recommendations and implement improvements to boost your rankings."},
             {
-              id: "6",
-              title: "What makes ProjectKoala different from other agencies?",
-              content: "We combine world-class design with data-driven SEO strategy. Our team genuinely cares about your success and we measure everything that matters.",
-            },
+              id: "6",              title: "What makes ProjectKoala different from other agencies?",              content: "We combine world-class design with data-driven SEO strategy. Our team genuinely cares about your success and we measure everything that matters."},
           ]}
         />
       </div>

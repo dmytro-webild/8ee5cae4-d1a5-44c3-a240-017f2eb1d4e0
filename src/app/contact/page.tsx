@@ -56,20 +56,11 @@ export default function ContactPage() {
           faqsAnimation="slide-up"
           faqs={[
             {
-              id: "1",
-              title: "How long does a typical web design project take?",
-              content: "Most web design projects take 8-12 weeks from initial consultation to launch, depending on complexity and scope. We work collaboratively throughout the process to ensure your vision is realized.",
-            },
+              id: "1",              title: "How long does a typical web design project take?",              content: "Most web design projects take 8-12 weeks from initial consultation to launch, depending on complexity and scope. We work collaboratively throughout the process to ensure your vision is realized."},
             {
-              id: "2",
-              title: "How soon will I see results from SEO?",
-              content: "SEO is a long-term strategy. While some improvements may appear within 6-8 weeks, significant results typically materialize within 3-6 months as search engines index and rank your content.",
-            },
+              id: "2",              title: "How soon will I see results from SEO?",              content: "SEO is a long-term strategy. While some improvements may appear within 6-8 weeks, significant results typically materialize within 3-6 months as search engines index and rank your content."},
             {
-              id: "3",
-              title: "Do you provide ongoing maintenance and support?",
-              content: "Yes! We offer ongoing maintenance, hosting, and support packages to keep your website secure, fast, and up-to-date. Our team is always available to help.",
-            },
+              id: "3",              title: "Do you provide ongoing maintenance and support?",              content: "Yes! We offer ongoing maintenance, hosting, and support packages to keep your website secure, fast, and up-to-date. Our team is always available to help."},
           ]}
         />
       </div>
