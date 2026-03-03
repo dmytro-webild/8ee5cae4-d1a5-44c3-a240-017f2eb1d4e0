@@ -47,7 +47,7 @@ export default function AboutPage() {
             { value: "150+", title: "Happy Clients Worldwide" },
           ]}
           useInvertedBackground={false}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUfw3w0IXHUH2ShdWc3nLNlDd/a-professional-team-of-web-designers-and-1772524542275-27451053.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQUfw3w0IXHUH2ShdWc3nLNlDd/a-professional-team-of-web-designers-and-1772524542275-27451053.png?_wi=2"
           imageAlt="ProjectKoala team working together"
           mediaAnimation="slide-up"
         />
